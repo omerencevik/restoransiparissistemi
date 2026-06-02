@@ -1,0 +1,6 @@
+{
+  "name": "Restoran Sipariş Sistemi",
+  "description": "20 masanın yiyecek ve içecek siparişlerini yöneten, sepet tutarlarını gösteren sipariş takip uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
